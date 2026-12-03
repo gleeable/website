@@ -1,12 +1,22 @@
 {
-  "updated_at": "2026-12-02 13:02:54",
-  "updated_at_kst": "2026-12-02 22:02:54",
+  "updated_at": "2026-12-03 17:12:21",
+  "updated_at_kst": "2026-12-04 02:12:21",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "안젤리나 졸리",
+      "title": "젠슨황 청문회",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%95%88%EC%A0%A4%EB%A6%AC%EB%82%98+%EC%A1%B8%EB%A6%AC&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%A0%A0%EC%8A%A8%ED%99%A9+%EC%B2%AD%EB%AC%B8%ED%9A%8C&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "title": "페덱",
+      "summary": "오늘 급상승 검색어 기반 주제",
+      "news_url": "https://news.google.com/search?q=%ED%8E%98%EB%8D%B1&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "title": "최요삼",
+      "summary": "오늘 급상승 검색어 기반 주제",
+      "news_url": "https://news.google.com/search?q=%EC%B5%9C%EC%9A%94%EC%82%BC&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "title": "acl two",
@@ -14,19 +24,9 @@
       "news_url": "https://news.google.com/search?q=acl+two&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "티켓링크",
+      "title": "이기인",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%ED%8B%B0%EC%BC%93%EB%A7%81%ED%81%AC&hl=ko&gl=KR&ceid=KR:ko"
-    },
-    {
-      "title": "정을영",
-      "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%A0%95%EC%9D%84%EC%98%81&hl=ko&gl=KR&ceid=KR:ko"
-    },
-    {
-      "title": "배그",
-      "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EB%B0%B0%EA%B7%B8&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%9D%B4%EA%B8%B0%EC%9D%B8&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
