@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-05 22:15:09",
-  "updated_at_kst": "2026-12-06 07:15:09",
+  "updated_at": "2026-12-06 22:19:53",
+  "updated_at_kst": "2026-12-07 07:19:53",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "적금",
+      "title": "atlético vs betis",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%A0%81%EA%B8%88&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=atl%C3%A9tico+vs+betis&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "예방 접종",
+      "title": "전북 현대 모터스 fc",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%98%88%EB%B0%A9+%EC%A0%91%EC%A2%85&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%A0%84%EB%B6%81+%ED%98%84%EB%8C%80+%EB%AA%A8%ED%84%B0%EC%8A%A4+fc&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "맨시티",
+      "title": "엔비디아",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EB%A7%A8%EC%8B%9C%ED%8B%B0&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "이적",
+      "title": "nfl",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%9D%B4%EC%A0%81&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=nfl&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "지도",
+      "title": "전투기",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%A7%80%EB%8F%84&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%A0%84%ED%88%AC%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
