@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-09 01:15:50",
-  "updated_at_kst": "2026-12-09 10:15:50",
+  "updated_at": "2026-12-10 05:38:09",
+  "updated_at_kst": "2026-12-10 14:38:09",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "국시원",
+      "title": "국회",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EA%B5%AD%EC%8B%9C%EC%9B%90&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EA%B5%AD%ED%9A%8C&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "교수",
+      "title": "위스키",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EA%B5%90%EC%88%98&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%9C%84%EC%8A%A4%ED%82%A4&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "위원장",
+      "title": "장학금",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%9C%84%EC%9B%90%EC%9E%A5&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%9E%A5%ED%95%99%EA%B8%88&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "렛츠런파크 영천",
+      "title": "과징금",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EB%A0%9B%EC%B8%A0%EB%9F%B0%ED%8C%8C%ED%81%AC+%EC%98%81%EC%B2%9C&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EA%B3%BC%EC%A7%95%EA%B8%88&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "메이저 리그 사커",
+      "title": "컵라면",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EB%A9%94%EC%9D%B4%EC%A0%80+%EB%A6%AC%EA%B7%B8+%EC%82%AC%EC%BB%A4&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%BB%B5%EB%9D%BC%EB%A9%B4&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
