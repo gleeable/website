@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-22 20:47:28",
-  "updated_at_kst": "2026-12-23 05:47:28",
+  "updated_at": "2026-12-23 20:35:51",
+  "updated_at_kst": "2026-12-24 05:35:51",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "x",
+      "title": "김민석",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=x&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%84%9D&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "정청래",
+      "title": "al-ahli vs al-nassr",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=al-ahli+vs+al-nassr&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "서영교",
+      "title": "al nassr",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=al+nassr&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "푸바오",
+      "title": "국가보안법 폐지",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95+%ED%8F%90%EC%A7%80&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "국내총생산",
+      "title": "알아흘리 사우디 대 알나스르",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC+%EC%82%AC%EC%9A%B0%EB%94%94+%EB%8C%80+%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
