@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-24 20:34:30",
-  "updated_at_kst": "2026-12-25 05:34:30",
+  "updated_at": "2026-12-25 20:29:44",
+  "updated_at_kst": "2026-12-26 05:29:44",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "roblox",
+      "title": "재난지원금",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=roblox&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%9E%AC%EB%82%9C%EC%A7%80%EC%9B%90%EA%B8%88&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "fc온라인",
+      "title": "nba",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=fc%EC%98%A8%EB%9D%BC%EC%9D%B8&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=nba&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "천천히 강렬하게 파트3",
+      "title": "뉴욕 대 샌안토니오",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88+%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C+%ED%8C%8C%ED%8A%B83&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EB%89%B4%EC%9A%95+%EB%8C%80+%EC%83%8C%EC%95%88%ED%86%A0%EB%8B%88%EC%98%A4&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+      "title": "삼성전기",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD+%EC%82%AC%EB%9E%91%EC%9D%B4+%EB%88%88%EC%97%90+%EB%B3%B4%EC%9D%B4%EB%8A%94+%EA%B2%83%EB%B3%B4%EB%8B%A4+%EA%B0%80%EA%B9%8C%EC%9D%B4+%EC%9E%88%EC%9D%8C&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "에어버스 a321neo",
+      "title": "이선민",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4+a321neo&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
