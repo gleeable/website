@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-26 19:22:55",
-  "updated_at_kst": "2026-12-27 04:22:55",
+  "updated_at": "2026-12-27 19:38:23",
+  "updated_at_kst": "2026-12-28 04:38:23",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "에버튼 대 선덜랜드 순위",
+      "title": "프리미어리그",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%97%90%EB%B2%84%ED%8A%BC+%EB%8C%80+%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C+%EC%88%9C%EC%9C%84&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "엄지성",
+      "title": "크리스털 팰리스 대 아스널",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8+%ED%8C%B0%EB%A6%AC%EC%8A%A4+%EB%8C%80+%EC%95%84%EC%8A%A4%EB%84%90&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "헐 시티 대 리버풀",
+      "title": "맨유",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%ED%97%90+%EC%8B%9C%ED%8B%B0+%EB%8C%80+%EB%A6%AC%EB%B2%84%ED%92%80&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EB%A7%A8%EC%9C%A0&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "레스터 시티 대 afc 윔블던",
+      "title": "무료중계",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0+%EC%8B%9C%ED%8B%B0+%EB%8C%80+afc+%EC%9C%94%EB%B8%94%EB%8D%98&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EB%AC%B4%EB%A3%8C%EC%A4%91%EA%B3%84&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "기사",
+      "title": "แมนยู พบ ฟอเรสต์",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EA%B8%B0%EC%82%AC&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9+%E0%B8%9E%E0%B8%9A+%E0%B8%9F%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%AA%E0%B8%95%E0%B9%8C&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
