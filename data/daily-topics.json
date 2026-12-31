@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-30 23:28:15",
-  "updated_at_kst": "2026-12-31 08:28:15",
+  "updated_at": "2026-12-31 21:19:24",
+  "updated_at_kst": "2027-01-01 06:19:24",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "제시 린가드",
+      "title": "넥슨",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%A0%9C%EC%8B%9C+%EB%A6%B0%EA%B0%80%EB%93%9C&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EB%84%A5%EC%8A%A8&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "ipswich town vs chelsea",
+      "title": "new year's day",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=ipswich+town+vs+chelsea&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=new+year%27s+day&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "알렉산더 왕",
+      "title": "새해 첫날",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%95%8C%EB%A0%89%EC%82%B0%EB%8D%94+%EC%99%95&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%83%88%ED%95%B4+%EC%B2%AB%EB%82%A0&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "thứ hạng của man utd gặp sunderland",
+      "title": "주가",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=th%E1%BB%A9+h%E1%BA%A1ng+c%E1%BB%A7a+man+utd+g%E1%BA%B7p+sunderland&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%A3%BC%EA%B0%80&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "天氣",
+      "title": "멜론",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%E5%A4%A9%E6%B0%A3&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EB%A9%9C%EB%A1%A0&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
