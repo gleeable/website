@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-31 21:19:24",
-  "updated_at_kst": "2027-01-01 06:19:24",
+  "updated_at": "2027-01-01 21:39:37",
+  "updated_at_kst": "2027-01-02 06:39:37",
   "source": "https://trends.google.com/trending/rss?geo=KR",
   "topics": [
     {
-      "title": "넥슨",
+      "title": "중앙일보",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EB%84%A5%EC%8A%A8&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "new year's day",
+      "title": "리즈 유나이티드 대 에버턴",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=new+year%27s+day&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EB%A6%AC%EC%A6%88+%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C+%EB%8C%80+%EC%97%90%EB%B2%84%ED%84%B4&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "새해 첫날",
+      "title": "서울역",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%83%88%ED%95%B4+%EC%B2%AB%EB%82%A0&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%84%9C%EC%9A%B8%EC%97%AD&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "주가",
+      "title": "엄지성",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EC%A3%BC%EA%B0%80&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
-      "title": "멜론",
+      "title": "종합병원",
       "summary": "오늘 급상승 검색어 기반 주제",
-      "news_url": "https://news.google.com/search?q=%EB%A9%9C%EB%A1%A0&hl=ko&gl=KR&ceid=KR:ko"
+      "news_url": "https://news.google.com/search?q=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
